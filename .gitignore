@@ -1,0 +1,29 @@
+# This repo holds docs + the `app/` submodule. The Next.js app has its own
+# .gitignore inside app/ — keep app-specific rules there, not here.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Tooling scratch
+.playwright-mcp/
+.superpowers/
+*.log
+
+# Source media and stray screenshots. Site assets belong in
+# app/public/assets/, not at the root of this repo.
+photos/
+admin-home.png
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+
+# Editor / env
+.vscode/
+.idea/
+.env
+.env.local
